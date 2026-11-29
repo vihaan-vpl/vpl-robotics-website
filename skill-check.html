@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill check: V5 parts, tools and shop safety · VPL Robotics</title>
+  <meta name="description" content="Name the core V5 structural parts and tools, and work safely in the shop.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <meta name="theme-color" content="#0b7f7b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="learn.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="learn.html#home" class="brand" aria-label="VPL Learning Platform home">
+      <img src="logo/vpl-logo-sm.webp" alt="" class="brand-logo" width="63" height="42">
+      <span class="page-nav-title">VPL Learning Platform</span>
+    </a>
+    <a href="signin.html" class="nav-link" id="signout">Sign out</a>
+  </div>
+</header>
+
+<main class="container skill-page">
+  <a class="back-link" href="learn.html#home">← All lessons</a>
+  <p class="eyebrow">Skill check</p>
+  <h1>V5 parts, tools and shop safety</h1>
+  <p class="skill-sub">Name the core V5 structural parts and tools, and work safely in the shop.</p>
+
+  <section class="skill-block" aria-labelledby="wyl">
+    <h2 id="wyl">What you'll learn</h2>
+    <ul class="check-list">
+      <li>C-channels, standoffs, shafts, bearings, collars and spacers</li>
+      <li>Which tool goes with which fastener</li>
+      <li>Shop safety: power off, glasses on, sort your parts</li>
+    </ul>
+  </section>
+
+  <section class="skill-block" aria-labelledby="res">
+    <h2 id="res">Free resources</h2>
+    <div class="res-links">
+      <a class="res-link" href="https://kb.vex.com" target="_blank" rel="noopener">
+        <strong>VEX Library ↗</strong><span>kb.vex.com</span>
+      </a>
+      <a class="res-link" href="https://wiki.purduesigbots.com" target="_blank" rel="noopener">
+        <strong>Purdue SIGBots wiki ↗</strong><span>wiki.purduesigbots.com</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="skill-block" aria-labelledby="qq">
+    <h2 id="qq">Quick quiz</h2>
+    <p class="how"><b>How it works:</b> Tap an answer to see right away if you got it. Get every question right to pass.</p>
+    <div id="skill-quiz"></div>
+  </section>
+</main>
+
+<footer class="footer footer-simple">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year">2026</span> VPL Robotics · <a href="index.html" style="color:#fff">Main site</a></p>
+    <p class="fine">VEX and VEX IQ are trademarks of Innovation First, Inc. VPL Robotics is not affiliated with or endorsed by VEX Robotics.</p>
+  </div>
+</footer>
+
+<script src="js/quiz.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('signout').addEventListener('click', function () { VPLStore.del('vpl_signed_in'); });
+
+  VPLQuiz(document.getElementById('skill-quiz'), [
+    { q: "You are about to change a gear on the robot. What should you do first?", o: ["Turn off the V5 Brain or unplug the battery", "Run the motors slowly so the gear lines up", "Loosen every screw on that side"] },
+    { q: "What thread size are standard VEX screws?", o: ["8-32", "6-32", "10-32"] },
+    { q: "Which nut uses nylon to lock a screw in place?", o: ["Lock nut", "Keps nut", "Wing nut"] }
+  ], {
+    passIf: function (s, t) { return s === t; },
+    passLabel: 'Passed',
+    failHint: 'Get every question right to pass. You can do it!',
+    onFinish: function (s, t, passed) { if (passed) VPLStore.set('vpl_skillcheck_passed', '1'); }
+  });
+</script>
+</body>
+</html>

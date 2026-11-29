@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · VPL Robotics</title>
+  <meta name="description" content="Sign in to the VPL Robotics learning platform, or try a quick preview quiz.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <meta name="theme-color" content="#0b7f7b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="learn.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand" aria-label="VPL Robotics home">
+      <img src="logo/vpl-logo-sm.webp" alt="" class="brand-logo" width="63" height="42">
+      <span>VPL Robotics</span>
+    </a>
+    <a href="index.html" class="nav-link">← Back to home</a>
+  </div>
+</header>
+
+<main>
+  <section class="signin">
+    <div class="container">
+      <div class="signin-card">
+        <div class="vpl-letters" aria-label="V P L">V<span>.</span> P<span>.</span> L<span>.</span></div>
+        <p class="signin-name">VPL Robotics</p>
+        <p class="signin-tag">Build it. Code it. Bot it!</p>
+
+        <button class="google-btn" id="google" type="button">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/>
+            <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/>
+            <path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/>
+            <path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/>
+          </svg>
+          Sign up with Google
+        </button>
+        <a href="learn.html" class="have-account" id="have-account">I already have an account</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="preview" aria-labelledby="preview-title">
+    <div class="container">
+      <p class="eyebrow center">Not signed up yet?</p>
+      <h2 class="center" id="preview-title">Preview our lessons</h2>
+      <p class="preview-intro">
+        Try a taste of our lessons with this quick quiz.
+        <span class="preview-note">(Example below showing quiz format and structure. Actual lessons will be in verbal and a slidedeck will be shared after each meeting. Other resources in our learning platform include (but are not limited to) : flashcards, matching, study prep, cram guides, and drill memorization.)</span>
+      </p>
+      <div class="quiz-holder" id="preview-quiz"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer footer-simple">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year">2026</span> VPL Robotics</p>
+    <p class="fine">VEX and VEX IQ are trademarks of Innovation First, Inc. VPL Robotics is not affiliated with or endorsed by VEX Robotics.</p>
+  </div>
+</footer>
+
+<script src="js/quiz.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Front-end demo: no real Google account is used yet. Both buttons open the learning platform.
+  function enter() { VPLStore.set('vpl_signed_in', '1'); location.href = 'learn.html'; }
+  document.getElementById('google').addEventListener('click', enter);
+  document.getElementById('have-account').addEventListener('click', function (e) { e.preventDefault(); enter(); });
+
+  VPLQuiz(document.getElementById('preview-quiz'), [
+    { q: "Which screws are the standard screws on VEX robots?", o: ["Star (Torx) screws", "Hex screws", "Flathead screws"] },
+    { q: "What is the rule about hex screws?", o: ["Never use them, they strip too easily", "Use them everywhere", "Only use them on wheels"] },
+    { q: "What makes a lock nut stay tight?", o: ["A nylon ring inside that grips the screw", "Glue on the threads", "A magnet inside the nut"] },
+    { q: "When is a Keps nut okay to use?", o: ["For quick prototyping and screw joints", "For permanent connections", "Never, it is banned"] },
+    { q: "Which nut should hold a permanent connection?", o: ["Lock nut", "Keps nut", "No nut is needed"] }
+  ]);
+</script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VPL Robotics — Build it. Code it. Bot it!</title>
+  <meta name="description" content="VPL Robotics is a free, student-led robotics club teaching kids to build and code robots with VEX IQ.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta name="theme-color" content="#0b7f7b">
+
+  <!-- Link previews (iMessage, WhatsApp, Instagram, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VPL Robotics">
+  <meta property="og:title" content="VPL Robotics: Build it. Code it. Bot it!">
+  <meta property="og:description" content="A free VEX IQ robotics club for kids, run by high school students who compete in VEX Robotics.">
+  <meta property="og:url" content="https://vpl-robotics-website.vercel.app/">
+  <meta property="og:image" content="https://vpl-robotics-website.vercel.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts load without blocking the page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap"></noscript>
+  <link rel="preload" as="image" href="logo/vpl-logo.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="VPL Robotics home">
+      <img src="logo/vpl-logo-sm.webp" alt="" class="brand-logo" width="63" height="42">
+      <span>VPL Robotics</span>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#story">Our Story</a>
+      <a href="#programs">Programs</a>
+      <a href="#team">Team</a>
+      <a href="#involved">Get Involved</a>
+      <a href="signin.html">Learn</a>
+      <a href="https://bit.ly/vplrobotics" class="btn btn-small">Sign Up</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO (matches the flyer) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+      <div class="pills">
+        <span class="pill pill-solid">100% FREE</span>
+      </div>
+      <h1>Build it.<br>Code it.<br><span class="accent">Bot it!</span></h1>
+      <p class="lead">A robotics club for kids learning VEX IQ, run by high school students who compete in VEX Robotics.</p>
+      <div class="chips">
+        <a href="https://bit.ly/vplrobotics" class="btn">Save your spot</a>
+        <a href="#story" class="btn btn-outline">Learn more</a>
+      </div>
+      </div>
+      <div class="hero-art">
+        <img src="logo/vpl-logo.webp" alt="VPL Robotics logo: a book, lightbulb, gear and rocket forming the letters VPL" width="447" height="297" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY JOIN + DETAILS -->
+  <section class="container" aria-label="Why join">
+    <div class="why">
+      <h2>Why join VPL?</h2>
+      <div class="it"><span class="ck">✓</span>Totally free, no cost to join</div>
+      <div class="it"><span class="ck">✓</span>Run by high school mentors with 4+ years of VEX experience each</div>
+      <div class="it"><span class="ck">✓</span>Mentors actively competing in VEX Robotics</div>
+      <div class="it"><span class="ck">✓</span>Learn to code (blocks, Python, C++) and key building concepts</div>
+    </div>
+    <div class="info">
+      <div class="cell"><small>WHEN</small>Sundays<br>5:30 – 7:00 PM</div>
+      <div class="cell"><small>WHERE</small>Location TBD</div>
+      <div class="cell"><small>SIGN UP</small><a href="https://bit.ly/vplrobotics">bit.ly/vplrobotics</a></div>
+    </div>
+  </section>
+
+  <!-- VPL STORY -->
+  <section id="story" class="section">
+    <div class="container">
+      <p class="eyebrow center">What VPL stands for</p>
+      <h2 class="center">Venture. Prototype. <span class="accent">Launch.</span></h2>
+      <p class="center sub">Our name is the journey every robot takes, and the three friends who started it all.</p>
+      <div class="steps">
+        <article class="step">
+          <div class="step-letter">V</div>
+          <h3>Venture</h3>
+          <p>Every build starts with a question. Kids explore a challenge, brainstorm ideas, and sketch what their robot could do.</p>
+        </article>
+        <article class="step">
+          <div class="step-letter">P</div>
+          <h3>Prototype</h3>
+          <p>Hands on the parts. Build, test, break things, and try again. Mistakes are how engineers get better.</p>
+        </article>
+        <article class="step">
+          <div class="step-letter">L</div>
+          <h3>Launch</h3>
+          <p>Code it, drive it, show it off. Kids finish by running their robot in a challenge and sharing what they made.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" class="section section-soft">
+    <div class="container">
+      <p class="eyebrow center">What we offer</p>
+      <h2 class="center">Programs</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>Sunday Robotics Club</h3>
+          <p>Our weekly club. Small groups build and code VEX IQ robots step by step, with a mentor at every table.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+          <h3>Coding Path</h3>
+          <p>Kids start with drag-and-drop blocks, then move up to Python and C++ when they're ready.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></div>
+          <h3>Challenge Days</h3>
+          <p>Friendly robot challenges where kids test their builds, work as a team, and show families what they made.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="section">
+    <div class="container">
+      <p class="eyebrow center">The people behind VPL</p>
+      <h2 class="center">Meet the founders</h2>
+      <p class="center sub">Three students who love building robots and want every kid to get the chance to try.</p>
+      <div class="team">
+        <article class="member">
+          <div class="avatar av-v">V</div>
+          <h3>Vihaan</h3>
+          <p class="role">Co-founder</p>
+          <ul class="facts">
+            <li>9th grade · DVHS</li>
+            <li>5 yrs robotics</li>
+            <li>Loves programming</li>
+          </ul>
+          <p class="intro">Programs VEX IQ and V5 robots and has competed at National and World-level events.</p>
+          <details class="bio">
+            <summary>Read full bio</summary>
+            <p>My name is Vihaan and I am in 9th grade at DVHS, where I am part of DVHS Robotics! I have been doing robotics for about 5 years, programming both VEX IQ and VEX V5 robots, and I have been in STEM programs for 6 to 7 years. I have also competed at the global level before qualifying for and participating in National and World-level competitions as part of VEX and several times for Globals at Destination Imagination.</p>
+            <p>My favorite part of robotics is programming, especially writing code, testing it, and improving it until the robot performs exactly the way I planned. Outside of robotics, I am a Life Scout in Boy Scouts Troop 888. I have completed various national level leadership trainings, which have taught me how to lead a team, communicate clearly, and teach younger students with patience and confidence.</p>
+            <p>I started VPL Robotics along with Lakshanth and Paarth to use my robotics experience and leadership skills to help elementary students build, code, and compete with confidence, and to launch the next generation of VEX IQ competitors!</p>
+          </details>
+        </article>
+        <article class="member">
+          <div class="avatar av-p">P</div>
+          <h3>Paarth Bansal</h3>
+          <p class="role">Co-founder</p>
+          <ul class="facts">
+            <li>Freshman · DVHS</li>
+            <li>4 yrs VEX V5</li>
+            <li>Math tutor</li>
+          </ul>
+          <p class="intro">Has competed in VEX V5 for 4 years and has run his own math tutoring club for 4 years.</p>
+          <details class="bio">
+            <summary>Read full bio</summary>
+            <p>Hello! I'm Paarth Bansal, one of the founders of VPL Robotics. I'm a freshman at DVHS with a deep passion for robotics and for teaching. I have participated in 4 years of VEX V5 Robotics and have led my own math tutoring club for 4 years.</p>
+            <p>I want to bring both my robotics and tutoring experience to VPL Robotics, so every student can have access to high quality education and competition experience. I look forward to working with you!</p>
+          </details>
+        </article>
+        <article class="member">
+          <div class="avatar av-l">L</div>
+          <h3>Lakshanth Vasu</h3>
+          <p class="role">Co-founder</p>
+          <ul class="facts">
+            <li>9th grade</li>
+            <li>VEX IQ → V5</li>
+            <li>Loves building</li>
+          </ul>
+          <p class="intro">Started VEX IQ in 4th grade and has since moved up to VEX V5, the next level of VEX.</p>
+          <details class="bio">
+            <summary>Read full bio</summary>
+            <p>My name is Lakshanth Vasu and I am in 9th grade. I started VEX IQ in 4th grade and did it for 2 years. I have now moved on to VEX V5, the next level of VEX. My favorite part of robotics is building.</p>
+            <p>I started VPL along with Vihaan and Paarth to use our knowledge to help educate the next generation of VEX IQ competitors.</p>
+          </details>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET INVOLVED -->
+  <section id="involved" class="section section-soft">
+    <div class="container">
+      <p class="eyebrow center">Join the journey</p>
+      <h2 class="center">Get involved</h2>
+      <div class="roles">
+        <div class="role-row">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div class="role-text">
+            <h3>Parents</h3>
+            <p>Sign your child up for the Sunday club. Groups are small so every kid gets hands-on time.</p>
+          </div>
+          <a href="https://bit.ly/vplrobotics" class="btn btn-small">Sign up</a>
+        </div>
+        <div class="role-row">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg></div>
+          <div class="role-text">
+            <h3>Volunteers</h3>
+            <p>High schoolers and adults who love STEM can help teach, mentor, or run events.</p>
+          </div>
+          <a href="#contact" class="btn btn-small btn-outline">Volunteer</a>
+        </div>
+        <div class="role-row">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <div class="role-text">
+            <h3>Supporters</h3>
+            <p>Robot kits are expensive. Donations help us keep the club free for every family.</p>
+          </div>
+          <a href="#contact" class="btn btn-small btn-outline">Support us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGN UP / CONTACT -->
+  <section id="contact" class="section signup">
+    <div class="blob b4"></div>
+    <div class="blob b5"></div>
+    <div class="container">
+      <div class="pills center-row"><span class="pill pill-soft">Small groups · Limited spots</span></div>
+      <h2>Save your spot now!</h2>
+      <p class="sub">Come build with us and have loads of fun. Questions, or want to volunteer or donate? Reach us through the same form.</p>
+      <a class="btn btn-big" href="https://bit.ly/vplrobotics">Sign up now</a>
+      <p class="note">Free to join. Optional yearly donations after year one help keep our robots running.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo"><img src="logo/vpl-logo.png" alt=""></span>
+      <div>
+        <strong>VPL Robotics</strong>
+        <p>Venture. Prototype. Launch.</p>
+      </div>
+    </div>
+    <div class="fine">
+      <p>&copy; <span id="year">2026</span> VPL Robotics. All rights reserved.</p>
+      <p>VEX and VEX IQ are trademarks of Innovation First, Inc. VPL Robotics is an independent organization and is not affiliated with or endorsed by VEX Robotics.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const btn = document.querySelector('.menu-btn');
+  const menu = document.getElementById('menu');
+  btn.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+</body>
+</html>

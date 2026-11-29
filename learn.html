@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VPL Learning Platform</title>
+  <meta name="description" content="VPL Robotics lessons with flashcards, matching games, quizzes, study guides and drills.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <meta name="theme-color" content="#0b7f7b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="learn.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="learn.html#home" class="brand" aria-label="VPL Learning Platform home">
+      <img src="logo/vpl-logo-sm.webp" alt="" class="brand-logo" width="63" height="42">
+      <span class="page-nav-title">VPL Learning Platform</span>
+    </a>
+    <a href="signin.html" class="nav-link" id="signout">Sign out</a>
+  </div>
+</header>
+
+<main id="app" class="container plat" aria-live="polite"></main>
+
+<footer class="footer footer-simple">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year">2026</span> VPL Robotics · <a href="index.html" style="color:#fff">Main site</a></p>
+    <p class="fine">VEX and VEX IQ are trademarks of Innovation First, Inc. VPL Robotics is not affiliated with or endorsed by VEX Robotics.</p>
+  </div>
+</footer>
+
+<script src="js/quiz.js"></script>
+<script src="js/lessons.js"></script>
+<script src="js/learn.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

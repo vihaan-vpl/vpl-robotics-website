@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="VPL Robotics logo">
+  <!-- Badge -->
+  <circle cx="50" cy="50" r="48" fill="#0b7f7b"/>
+
+  <!-- Venture: the journey trail -->
+  <circle cx="27.5" cy="72.5" r="4.2" fill="#ffffff" opacity=".9"/>
+  <circle cx="21.5" cy="78.5" r="3" fill="#ffffff" opacity=".6"/>
+  <circle cx="16.6" cy="83.4" r="2" fill="#ffffff" opacity=".35"/>
+
+  <!-- Launch: the rocket -->
+  <g transform="translate(2 -2) rotate(45 50 50) translate(50 50) scale(.76) translate(-50 -50)">
+    <path d="M42 66 L50 84 L58 66 Z" fill="#ffc845"/>
+    <path d="M45 66 L50 77 L55 66 Z" fill="#ff8a3d"/>
+    <path d="M36 50 L24 63 L24 72 L36 66 Z" fill="#d5f5f2"/>
+    <path d="M64 50 L76 63 L76 72 L64 66 Z" fill="#d5f5f2"/>
+    <path d="M50 12 C61 21 65 33 65 47 L65 67 L35 67 L35 47 C35 33 39 21 50 12 Z" fill="#ffffff"/>
+    <!-- Prototype: gear window -->
+    <circle cx="50" cy="43" r="7.6" fill="none" stroke="#0a3a3d" stroke-width="3.4" stroke-dasharray="3 2.97"/>
+    <circle cx="50" cy="43" r="6.4" fill="#0a3a3d"/>
+    <circle cx="50" cy="43" r="2.6" fill="#ffffff"/>
+  </g>
+</svg>
