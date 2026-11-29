@@ -2,7 +2,9 @@
 
 **Venture. Prototype. Launch.** A free VEX IQ robotics club for elementary school kids, run by high school students.
 
-A static site (plain HTML, CSS and JavaScript) with no build step. It's hosted on Vercel.
+**Live site: https://vplrobotics.org**
+
+A static site (plain HTML, CSS and JavaScript) with no build step. It's hosted on Vercel, and the domain is registered at Spaceship (an A record for `@` and a CNAME for `www` point to Vercel).
 
 ## Pages
 | File | What it is |
